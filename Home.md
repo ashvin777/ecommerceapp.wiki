@@ -1,7 +1,7 @@
 #ecommerceapp wiki
 -------------
 
-Postgresql -
+Postgresql newid() Method -
 
 ```
 CREATE or REPLACE FUNCTION "common"."newid"() 
