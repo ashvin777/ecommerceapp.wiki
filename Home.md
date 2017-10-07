@@ -1,8 +1,8 @@
 #ecommerceapp wiki
 -------------
 
-Postgresql newid() Method -
-======
+**Postgresql newid() Method ======-**
+
 ```
 CREATE or REPLACE FUNCTION "common"."newid"() 
 RETURNS "pg_catalog"."varchar" AS 
@@ -29,6 +29,6 @@ $BODY$
 LANGUAGE 'plpgsql' VOLATILE SECURITY DEFINER; 
 ```
 
-Sample Data Generator - 
-======
+**JSON Data Generator - **
+
 https://www.json-generator.com/
