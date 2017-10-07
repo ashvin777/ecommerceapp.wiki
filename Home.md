@@ -2,7 +2,7 @@
 -------------
 
 Postgresql newid() Method -
--------
+======
 ```
 CREATE or REPLACE FUNCTION "common"."newid"() 
 RETURNS "pg_catalog"."varchar" AS 
@@ -30,6 +30,5 @@ LANGUAGE 'plpgsql' VOLATILE SECURITY DEFINER;
 ```
 
 Sample Data Generator - 
-----------
-
+======
 https://www.json-generator.com/
